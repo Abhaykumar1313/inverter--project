@@ -1,0 +1,12 @@
+Thu Dec  3 12:14:35 UTC 2026 data/raw/inverter_boundary.csv RMS=253.1 V  Peak=356.4 V  f=50.50 Hz  THD=5.0%
+ALERT: voltage out of limit
+ALERT: THD above limit
+Thu Dec  3 12:14:36 UTC 2026 data/raw/inverter_distorted.csv RMS=233.5 V  Peak=311.7 V  f=50.00 Hz  THD=18.0%
+ALERT: THD above limit
+Thu Dec  3 12:14:36 UTC 2026 data/raw/inverter_freq_dev.csv RMS=229.9 V  Peak=324.7 V  f=52.00 Hz  THD=2.2%
+ALERT: frequency deviation
+Thu Dec  3 12:14:37 UTC 2026 data/raw/inverter_normal.csv RMS=229.9 V  Peak=325.0 V  f=50.00 Hz  THD=2.2%
+Thu Dec  3 12:14:37 UTC 2026 data/raw/inverter_overvolt.csv RMS=287.5 V  Peak=404.8 V  f=50.00 Hz  THD=3.6%
+ALERT: voltage out of limit
+Thu Dec  3 12:14:37 UTC 2026 data/raw/inverter_undervolt.csv RMS=172.5 V  Peak=244.1 V  f=50.00 Hz  THD=3.6%
+ALERT: voltage out of limit
