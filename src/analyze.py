@@ -29,3 +29,4 @@ if __name__ == "__main__":
     if abs(r-vn)/vn*100 > tol:                      print("ALERT: voltage out of limit")
     if abs(f0-float(L["nominal_freq"])) > float(L["freq_tolerance_hz"]): print("ALERT: frequency deviation")
     if t > float(L["thd_limit_pct"]):               print("ALERT: THD above limit")
+# Analysis module: RMS, peak, frequency, THD
