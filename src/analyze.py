@@ -3,7 +3,17 @@ import numpy as np, pandas as pd
 
 def load(path):
     df = pd.read_csv(path)
+    n_raw = len(df)
     df = df.dropna()
+    n_nan = n_raw - len(df)
+    bad = df["voltage_V"].abs() > 500
+    n_bad = int(bad.sum())
+    df = df[~bad]
+    if n_nan or n_bad:
+        print(f"WARNING: removed {n_nan} missing and {n_bad} out-of-range rows")
+    if len(df) < 200:
+        print("ERROR: fewer than one full cycle of data, file rejected")
+        sys.exit(1)
     return df
 
 def rms(v):           return np.sqrt(np.mean(v**2))
